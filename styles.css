@@ -314,3 +314,33 @@ select {
     position: static;
   }
 }
+
+@media (max-width: 560px) {
+  .app {
+    width: calc(100% - 12px);
+    padding: 16px 0;
+  }
+
+  .matrix-wrap {
+    overflow: visible;
+  }
+
+  .matrix {
+    grid-template-columns: repeat(13, minmax(0, 1fr));
+    gap: 2px;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .cell {
+    min-width: 0;
+    border-radius: 4px;
+    font-size: 8px;
+    line-height: 1;
+    padding: 0;
+  }
+
+  .cell.is-wrong {
+    outline-width: 2px;
+  }
+}
