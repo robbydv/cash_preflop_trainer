@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Префлоп чарты</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Green Charts trainer</p>
+          <h1>Префлоп чарты</h1>
+        </div>
+        <div class="score-strip" aria-live="polite">
+          <span id="progressText">0 / 169</span>
+          <span id="accuracyText">Точность: --</span>
+        </div>
+      </header>
+
+      <section class="toolbar" aria-label="Выбор упражнения">
+        <label class="select-field">
+          <button id="randomButton" class="ghost-button random-button" type="button">Random chart</button>
+          <span>Чарт</span>
+          <select id="chartSelect"></select>
+        </label>
+        <div id="actionPalette" class="palette" aria-label="Действия"></div>
+        <button id="checkButton" class="primary-button" type="button">Проверить</button>
+        <button id="resetButton" class="ghost-button" type="button">Очистить</button>
+      </section>
+
+      <section class="trainer">
+        <aside class="summary">
+          <p class="panel-label">Текущая цель</p>
+          <h2 id="chartTitle"></h2>
+          <div id="activeAction" class="active-action"></div>
+          <div id="resultPanel" class="result-panel is-hidden"></div>
+        </aside>
+
+        <div class="matrix-wrap">
+          <div id="matrix" class="matrix" aria-label="Пустая матрица рук"></div>
+          <section id="answerSection" class="answer-section is-hidden" aria-label="Правильный результат">
+            <h3>Правильный результат</h3>
+            <div id="answerMatrix" class="matrix"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="charts-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
